@@ -65,27 +65,6 @@ sudo systemctl enable rsyslog
 - Metric: FailedSSHAttempts
 - Threshold: >= 5 in 1 minute
 - Actions: SNS topic
-
-## Demo Screenshots
-
-### Attack Simulation
-![Attack](screenshots/01-attack-simulation.png)
-
-### CloudWatch Logs
-![Logs](screenshots/02-cloudwatch-logs.png)
-
-### Alarm Triggered
-![Alarm](screenshots/03-alarm-in-alarm.png)
-
-### Email Alert
-![Email](screenshots/04-email-alert.png)
-
-### EC2 Quarantined
-![Quarantine](screenshots/05-ec2-quarantined.png)
-
-### Lambda Execution
-![Lambda](screenshots/06-lambda-execution.png)
-
 ## Key Learnings
 
 - AWS Security Groups are allow-only — real quarantine means isolating 
